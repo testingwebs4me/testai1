@@ -4,7 +4,17 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <title>AIVOLVE Innovations - Intelligent AI-Powered IT Systems</title>
+    <title>AIVOLVE Innovations - Where Your Vision Meets AI Innovation</title>
+    
+    <!-- Website Icon/Favicon -->
+    <link rel="icon" type="image/png" href="https://i.ibb.co/YOUR-FAVICON-IMAGE.png">
+    <link rel="shortcut icon" type="image/png" href="https://i.ibb.co/YOUR-FAVICON-IMAGE.png">
+    <link rel="apple-touch-icon" href="https://i.ibb.co/YOUR-FAVICON-IMAGE.png">
+    
+    <!-- Google Fonts for Arabic -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&display=swap" rel="stylesheet">
     
     <style>
         * {
@@ -19,6 +29,26 @@
             color: white;
             overflow-x: hidden;
             line-height: 1.6;
+        }
+
+        /* Arabic font styling - Improved */
+        body.rtl {
+            direction: rtl;
+            font-family: 'Cairo', 'Arial', sans-serif;
+        }
+
+        body.rtl * {
+            font-family: 'Cairo', 'Arial', sans-serif;
+            font-size: calc(1em + 1px);
+            font-weight: 500;
+        }
+
+        body.rtl h1, body.rtl h2, body.rtl h3 {
+            font-weight: 700;
+        }
+
+        body.rtl p {
+            line-height: 1.8;
         }
 
         /* Smooth scroll behavior */
@@ -106,18 +136,15 @@
             transform: scale(1.05);
         }
 
-        .logo-triangle {
-            width: 0;
-            height: 0;
-            border-left: 15px solid transparent;
-            border-right: 15px solid transparent;
-            border-bottom: 26px solid #AEB938;
+        .logo-img {
+            height: 40px;
+            width: auto;
             margin-right: 10px;
             transition: transform 0.3s ease;
         }
 
-        .logo:hover .logo-triangle {
-            transform: rotate(180deg);
+        .logo:hover .logo-img {
+            transform: rotate(10deg) scale(1.1);
         }
 
         .nav-links {
@@ -135,6 +162,11 @@
             position: relative;
             overflow: hidden;
             transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        .nav-links a span {
+            position: relative;
+            z-index: 2;
         }
 
         .nav-links a::before {
@@ -320,6 +352,13 @@
             animation: title-glow 3s ease-in-out infinite;
         }
 
+        .hero .tagline {
+            font-size: clamp(20px, 3vw, 28px);
+            margin-bottom: 20px;
+            color: white;
+            font-weight: 300;
+        }
+
         @keyframes title-glow {
             0%, 100% { text-shadow: 2px 2px 4px rgba(0,0,0,0.3), 0 0 30px rgba(174, 185, 56, 0.3); }
             50% { text-shadow: 2px 2px 4px rgba(0,0,0,0.3), 0 0 40px rgba(174, 185, 56, 0.5); }
@@ -399,11 +438,81 @@
             transform: translateY(0);
         }
 
-        /* Services Section */
-        .services {
+        /* Vision Section */
+        .vision {
             padding: 80px 20px;
             background: #f8f9fa;
             color: #333;
+            position: relative;
+        }
+
+        .vision-content {
+            max-width: 1200px;
+            margin: 0 auto;
+            text-align: center;
+        }
+
+        .vision-content h2 {
+            font-size: clamp(28px, 4vw, 36px);
+            margin-bottom: 30px;
+            color: #0A5B5D;
+            position: relative;
+            display: inline-block;
+        }
+
+        .vision-content h2::after {
+            content: '';
+            position: absolute;
+            bottom: -10px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 0;
+            height: 3px;
+            background: #AEB938;
+            transition: width 0.6s;
+        }
+
+        .vision-content h2.visible::after {
+            width: 100px;
+        }
+
+        .vision-statement {
+            font-size: clamp(20px, 3vw, 28px);
+            color: #0A5B5D;
+            margin-bottom: 40px;
+            font-weight: 500;
+        }
+
+        .vision-pillars {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+            margin-top: 50px;
+        }
+
+        .vision-pillar {
+            padding: 30px 20px;
+            background: white;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            transition: all 0.3s ease;
+        }
+
+        .vision-pillar:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 30px rgba(0,0,0,0.2);
+        }
+
+        .vision-pillar h3 {
+            color: #0A5B5D;
+            margin-bottom: 10px;
+        }
+
+        /* Services Section */
+        .services {
+            padding: 80px 20px;
+            background: linear-gradient(135deg, #0A5B5D, #1a1a2e);
+            color: white;
             position: relative;
             overflow: hidden;
         }
@@ -428,18 +537,19 @@
             text-align: center;
             font-size: clamp(28px, 4vw, 36px);
             margin-bottom: 20px;
-            color: #0A5B5D;
+            color: white;
             position: relative;
         }
 
-        .section-subtitle {
+        .services .section-subtitle {
             text-align: center;
             font-size: 18px;
             margin-bottom: 50px;
-            opacity: 0.8;
+            opacity: 0.9;
             max-width: 700px;
             margin-left: auto;
             margin-right: auto;
+            color: white;
         }
 
         .services-grid {
@@ -453,13 +563,14 @@
         }
 
         .service-card {
-            background: white;
+            background: rgba(255, 255, 255, 0.95);
             padding: 30px;
             border-radius: 10px;
-            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            box-shadow: 0 5px 15px rgba(0,0,0,0.2);
             transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
             position: relative;
             overflow: hidden;
+            color: #333;
         }
 
         .service-card::before {
@@ -479,7 +590,8 @@
 
         .service-card:hover {
             transform: translateY(-10px) scale(1.02);
-            box-shadow: 0 15px 40px rgba(0,0,0,0.2);
+            box-shadow: 0 15px 40px rgba(0,0,0,0.3);
+            background: white;
         }
 
         .service-icon {
@@ -540,19 +652,11 @@
         .service-features li:nth-child(3) { --index: 3; }
 
         .service-features li:before {
-            content: '✓';
+            content: '➤';
             position: absolute;
             left: 0;
             color: #AEB938;
             font-weight: bold;
-            animation: check-pop 0.3s ease;
-            animation-delay: calc(var(--index) * 0.1s + 0.5s);
-        }
-
-        @keyframes check-pop {
-            0% { transform: scale(0); }
-            50% { transform: scale(1.2); }
-            100% { transform: scale(1); }
         }
 
         /* Why Choose Section */
@@ -648,55 +752,184 @@
             opacity: 1;
         }
 
-        /* About Section */
-        .about {
+        /* Clients Section */
+        .clients {
             padding: 80px 20px;
             background: #f8f9fa;
-            color: #333;
+            overflow: hidden;
             position: relative;
         }
 
-        .about-content {
-            max-width: 800px;
-            margin: 0 auto;
+        .clients h2 {
             text-align: center;
+            font-size: clamp(28px, 4vw, 36px);
+            margin-bottom: 50px;
+            color: #0A5B5D;
         }
 
-        .about-content h2 {
+        .clients-wrapper {
+            position: relative;
+            width: 100%;
+            overflow: hidden;
+            padding: 20px 0;
+        }
+
+        .clients-slider {
+            display: flex;
+            animation: slide 30s linear infinite;
+            width: fit-content;
+        }
+
+        .clients-slider:hover {
+            animation-play-state: paused;
+        }
+
+        @keyframes slide {
+            0% {
+                transform: translateX(0);
+            }
+            100% {
+                transform: translateX(-50%);
+            }
+        }
+
+        .client-logo {
+            flex: 0 0 auto;
+            margin: 0 40px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            min-width: 150px;
+            height: 80px;
+            opacity: 0.7;
+            transition: all 0.3s ease;
+            filter: grayscale(100%);
+        }
+
+        .client-logo:hover {
+            opacity: 1;
+            transform: scale(1.1);
+            filter: grayscale(0%);
+        }
+
+        .client-logo img {
+            max-width: 150px;
+            max-height: 60px;
+            width: auto;
+            height: auto;
+            object-fit: contain;
+        }
+
+        /* Partners Section */
+        .partners {
+            padding: 80px 20px;
+            background: white;
+            position: relative;
+        }
+
+        .partners h2 {
+            text-align: center;
+            font-size: clamp(28px, 4vw, 36px);
+            margin-bottom: 50px;
+            color: #0A5B5D;
+        }
+
+        .partners-grid {
+            max-width: 1000px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 40px;
+            align-items: center;
+        }
+
+        .partner-logo {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+            transition: transform 0.3s ease;
+            filter: grayscale(50%);
+        }
+
+        .partner-logo:hover {
+            transform: scale(1.1);
+            filter: grayscale(0%);
+        }
+
+        .partner-logo img {
+            max-width: 150px;
+            height: auto;
+        }
+
+        /* IT Talent Section */
+        .talent {
+            padding: 80px 20px;
+            background: linear-gradient(135deg, #1a1a2e, #0A5B5D);
+            color: white;
+            position: relative;
+        }
+
+        .talent-content {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .talent h2 {
+            text-align: center;
             font-size: clamp(28px, 4vw, 36px);
             margin-bottom: 30px;
-            color: #0A5B5D;
-            position: relative;
-            display: inline-block;
+            color: white;
         }
 
-        .about-content h2::after {
-            content: '';
-            position: absolute;
-            bottom: -10px;
-            left: 50%;
-            transform: translateX(-50%);
-            width: 0;
-            height: 3px;
+        .talent-description {
+            text-align: center;
+            max-width: 800px;
+            margin: 0 auto 50px;
+            font-size: 18px;
+            opacity: 0.9;
+        }
+
+        .talent-features {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+            margin-top: 40px;
+        }
+
+        .talent-feature {
+            background: rgba(255, 255, 255, 0.1);
+            padding: 25px;
+            border-radius: 10px;
+            border: 1px solid rgba(174, 185, 56, 0.3);
+            transition: all 0.3s ease;
+        }
+
+        .talent-feature:hover {
+            background: rgba(174, 185, 56, 0.1);
+            transform: translateY(-5px);
+            box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+        }
+
+        .talent-feature h3 {
+            color: #AEB938;
+            margin-bottom: 10px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .talent-feature .number {
             background: #AEB938;
-            transition: width 0.6s;
+            color: #1a1a2e;
+            width: 30px;
+            height: 30px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
         }
-
-        .about-content h2.visible::after {
-            width: 100px;
-        }
-
-        .about-content p {
-            font-size: 16px;
-            line-height: 1.8;
-            margin-bottom: 20px;
-            opacity: 0;
-            animation: fade-in-up 0.8s ease forwards;
-            animation-delay: calc(var(--p-index) * 0.2s);
-        }
-
-        .about-content p:nth-child(2) { --p-index: 1; }
-        .about-content p:nth-child(3) { --p-index: 2; }
 
         /* Contact Section */
         .contact {
@@ -882,6 +1115,14 @@
             overflow: hidden;
         }
 
+        .social-links a svg {
+            width: 20px;
+            height: 20px;
+            fill: currentColor;
+            z-index: 1;
+            position: relative;
+        }
+
         .social-links a::before {
             content: '';
             position: absolute;
@@ -920,6 +1161,10 @@
 
         /* Mobile Responsive */
         @media (max-width: 768px) {
+            .logo-img {
+                height: 35px;
+            }
+
             .nav-links {
                 display: none;
                 position: fixed;
@@ -984,27 +1229,70 @@
             .shape1, .shape2 {
                 display: none;
             }
+
+            .vision-pillars {
+                grid-template-columns: 1fr;
+            }
+
+            .talent-features {
+                grid-template-columns: 1fr;
+            }
+
+            .partners-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
         }
 
         /* Hide elements for language switching */
         [data-lang] {
-            display: none;
+            display: none !important;
         }
 
-        [data-lang="en"] {
-            display: block;
-        }
-
-        body.rtl {
-            direction: rtl;
+        body:not(.rtl) [data-lang="en"] {
+            display: inline-block !important;
         }
 
         body.rtl [data-lang="ar"] {
-            display: block;
+            display: inline-block !important;
         }
 
-        body.rtl [data-lang="en"] {
-            display: none;
+        /* Special case for block elements */
+        h1[data-lang], h2[data-lang], h3[data-lang], p[data-lang], div[data-lang] {
+            display: none !important;
+        }
+
+        body:not(.rtl) h1[data-lang="en"], 
+        body:not(.rtl) h2[data-lang="en"], 
+        body:not(.rtl) h3[data-lang="en"], 
+        body:not(.rtl) p[data-lang="en"],
+        body:not(.rtl) div[data-lang="en"] {
+            display: block !important;
+        }
+
+        body.rtl h1[data-lang="ar"], 
+        body.rtl h2[data-lang="ar"], 
+        body.rtl h3[data-lang="ar"], 
+        body.rtl p[data-lang="ar"],
+        body.rtl div[data-lang="ar"] {
+            display: block !important;
+        }
+
+        /* Form inputs special handling */
+        input[data-lang], textarea[data-lang] {
+            display: none !important;
+        }
+
+        body:not(.rtl) input[data-lang="en"], 
+        body:not(.rtl) textarea[data-lang="en"] {
+            display: block !important;
+            width: 100%;
+        }
+
+        body.rtl input[data-lang="ar"], 
+        body.rtl textarea[data-lang="ar"] {
+            display: block !important;
+            width: 100%;
+            text-align: right;
         }
 
         /* Cursor effect */
@@ -1042,16 +1330,35 @@
     <nav id="navbar">
         <div class="nav-container">
             <a href="#home" class="logo">
-                <div class="logo-triangle"></div>
-                <span>AIVOLVE</span>
+                <!-- Replace YOUR-LOGO-IMAGE with your actual image URL from ibb.co -->
+                <img src="https://i.ibb.co/YOUR-LOGO-IMAGE.png" alt="AIVOLVE Logo" class="logo-img">
             </a>
             
             <ul class="nav-links" id="navLinks">
-                <li><a href="#services">Services</a></li>
-                <li><a href="#features">Features</a></li>
-                <li><a href="#about">About</a></li>
-                <li><a href="#contact">Contact</a></li>
-                <li><a href="#contact" class="cta-nav">Get Started</a></li>
+                <li><a href="#vision">
+                    <span data-lang="en">Vision</span>
+                    <span data-lang="ar">الرؤية</span>
+                </a></li>
+                <li><a href="#services">
+                    <span data-lang="en">Services</span>
+                    <span data-lang="ar">الخدمات</span>
+                </a></li>
+                <li><a href="#features">
+                    <span data-lang="en">Why Aivolve</span>
+                    <span data-lang="ar">لماذا Aivolve</span>
+                </a></li>
+                <li><a href="#clients">
+                    <span data-lang="en">Clients</span>
+                    <span data-lang="ar">العملاء</span>
+                </a></li>
+                <li><a href="#contact">
+                    <span data-lang="en">Contact</span>
+                    <span data-lang="ar">اتصل</span>
+                </a></li>
+                <li><a href="#contact" class="cta-nav">
+                    <span data-lang="en">Get Started</span>
+                    <span data-lang="ar">ابدأ الآن</span>
+                </a></li>
                 <li><button class="lang-switch" onclick="toggleLanguage()">AR</button></li>
             </ul>
             
@@ -1070,54 +1377,158 @@
             <div class="shape shape2"></div>
         </div>
         <div class="hero-content">
-            <h1 data-lang="en">Intelligent AI-Powered IT Systems</h1>
-            <h1 data-lang="ar" style="display:none;">أنظمة تكنولوجيا معلومات ذكية مدعومة بالذكاء الاصطناعي</h1>
+            <h1 data-lang="en">AIVOLVE INNOVATIONS</h1>
+            <h1 data-lang="ar">AIVOLVE للابتكارات</h1>
             
-            <p data-lang="en">Streamline and optimize your operations with our end-to-end platforms that bring real-time visibility, predictive analytics, and automation into one seamless experience.</p>
-            <p data-lang="ar" style="display:none;">قم بتبسيط وتحسين عملياتك من خلال منصاتنا الشاملة التي توفر رؤية فورية وتحليلات تنبؤية وأتمتة في تجربة واحدة سلسة.</p>
+            <p class="tagline" data-lang="en">Where Your Vision Meets AI Innovation</p>
+            <p class="tagline" data-lang="ar">حيث تلتقي رؤيتك بابتكار الذكاء الاصطناعي</p>
+            
+            <p data-lang="en">Smart Tech. Real Results. Leveraging AI for Business Solutions.</p>
+            <p data-lang="ar">تقنية ذكية. نتائج حقيقية. الاستفادة من الذكاء الاصطناعي لحلول الأعمال.</p>
             
             <div class="cta-buttons">
-                <a href="#contact" class="btn btn-primary">Start Your Transformation</a>
+                <a href="#contact" class="btn btn-primary">
+                    <span data-lang="en">Start Your Transformation</span>
+                    <span data-lang="ar">ابدأ التحول الرقمي</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Vision Section -->
+    <section class="vision" id="vision">
+        <div class="vision-content reveal">
+            <h2>
+                <span data-lang="en">Our Vision</span>
+                <span data-lang="ar">رؤيتنا</span>
+            </h2>
+            <p class="vision-statement">
+                <span data-lang="en">Empowering growth through Smart Tech, Elite Talents, and Trusted Innovations.</span>
+                <span data-lang="ar">تمكين النمو من خلال التقنية الذكية والمواهب المتميزة والابتكارات الموثوقة.</span>
+            </p>
+            
+            <div class="vision-pillars">
+                <div class="vision-pillar reveal">
+                    <h3>
+                        <span data-lang="en">Elite Talents</span>
+                        <span data-lang="ar">المواهب المتميزة</span>
+                    </h3>
+                    <p>
+                        <span data-lang="en">Access to world-class IT professionals across all domains</span>
+                        <span data-lang="ar">الوصول إلى محترفي تقنية المعلومات على مستوى عالمي في جميع المجالات</span>
+                    </p>
+                </div>
+                <div class="vision-pillar reveal">
+                    <h3>
+                        <span data-lang="en">Smart Tech</span>
+                        <span data-lang="ar">التقنية الذكية</span>
+                    </h3>
+                    <p>
+                        <span data-lang="en">Cutting-edge AI and automation solutions that drive efficiency</span>
+                        <span data-lang="ar">حلول الذكاء الاصطناعي والأتمتة المتطورة التي تحقق الكفاءة</span>
+                    </p>
+                </div>
+                <div class="vision-pillar reveal">
+                    <h3>
+                        <span data-lang="en">Trusted Innovations</span>
+                        <span data-lang="ar">الابتكارات الموثوقة</span>
+                    </h3>
+                    <p>
+                        <span data-lang="en">Proven solutions backed by deep expertise and strong partnerships</span>
+                        <span data-lang="ar">حلول مثبتة مدعومة بخبرة عميقة وشراكات قوية</span>
+                    </p>
+                </div>
             </div>
         </div>
     </section>
 
     <!-- Services Section -->
     <section class="services" id="services">
-        <h2 class="section-title reveal">Our Services</h2>
-        <p class="section-subtitle reveal">Comprehensive AI-driven solutions tailored to your business needs</p>
+        <h2 class="section-title reveal">
+            <span data-lang="en">What We Deliver</span>
+            <span data-lang="ar">ما نقدمه</span>
+        </h2>
+        <p class="section-subtitle reveal">
+            <span data-lang="en">Comprehensive AI-driven solutions tailored to your business needs</span>
+            <span data-lang="ar">حلول شاملة مدعومة بالذكاء الاصطناعي مصممة خصيصاً لاحتياجات عملك</span>
+        </p>
         
         <div class="services-grid">
             <div class="service-card reveal">
-                <div class="service-icon">🛡️</div>
-                <h3>Managed IT Services</h3>
-                <p>End-to-end management of IT operations, infrastructure, and services so you can focus on your core business.</p>
-                <ul class="service-features">
-                    <li>Cybersecurity</li>
-                    <li>Network Management</li>
-                    <li>Remote Monitoring and Support</li>
-                </ul>
-            </div>
-            
-            <div class="service-card reveal">
                 <div class="service-icon">💻</div>
-                <h3>Custom Software Development</h3>
-                <p>Scalable, integrated solutions tailored to your unique business needs</p>
+                <h3>
+                    <span data-lang="en">Custom Software Development</span>
+                    <span data-lang="ar">تطوير البرمجيات المخصصة</span>
+                </h3>
+                <p>
+                    <span data-lang="en">Scalable, integrated solutions tailored to your unique business needs</span>
+                    <span data-lang="ar">حلول قابلة للتطوير ومتكاملة مصممة خصيصاً لاحتياجات عملك الفريدة</span>
+                </p>
                 <ul class="service-features">
-                    <li>AI & Advanced Analytics</li>
-                    <li>System Integration</li>
-                    <li>Data Analytics</li>
+                    <li>
+                        <span data-lang="en">AI & Advanced Analytics</span>
+                        <span data-lang="ar">الذكاء الاصطناعي والتحليلات المتقدمة</span>
+                    </li>
+                    <li>
+                        <span data-lang="en">System Integration</span>
+                        <span data-lang="ar">تكامل الأنظمة</span>
+                    </li>
+                    <li>
+                        <span data-lang="en">Data Analytics</span>
+                        <span data-lang="ar">تحليل البيانات</span>
+                    </li>
                 </ul>
             </div>
             
             <div class="service-card reveal">
                 <div class="service-icon">☁️</div>
-                <h3>Cloud Infrastructure</h3>
-                <p>Secure, scalable, and future-ready architectures that grow with you.</p>
+                <h3>
+                    <span data-lang="en">Cloud Infrastructure</span>
+                    <span data-lang="ar">البنية التحتية السحابية</span>
+                </h3>
+                <p>
+                    <span data-lang="en">Secure, scalable, and future-ready architectures that grow with you</span>
+                    <span data-lang="ar">بنية تحتية آمنة وقابلة للتطوير وجاهزة للمستقبل تنمو معك</span>
+                </p>
                 <ul class="service-features">
-                    <li>Cloud Migration</li>
-                    <li>Hybrid Cloud Solutions</li>
-                    <li>Cloud Security</li>
+                    <li>
+                        <span data-lang="en">Cloud Migration</span>
+                        <span data-lang="ar">الترحيل السحابي</span>
+                    </li>
+                    <li>
+                        <span data-lang="en">Hybrid Cloud Solutions</span>
+                        <span data-lang="ar">حلول السحابة الهجينة</span>
+                    </li>
+                    <li>
+                        <span data-lang="en">Cloud Security</span>
+                        <span data-lang="ar">أمن السحابة</span>
+                    </li>
+                </ul>
+            </div>
+            
+            <div class="service-card reveal">
+                <div class="service-icon">🛡️</div>
+                <h3>
+                    <span data-lang="en">Managed IT Services</span>
+                    <span data-lang="ar">خدمات تقنية المعلومات المُدارة</span>
+                </h3>
+                <p>
+                    <span data-lang="en">End-to-end management of IT operations, infrastructure, and services—so you can focus on your core business</span>
+                    <span data-lang="ar">إدارة شاملة لعمليات وبنية تحتية وخدمات تقنية المعلومات لتتمكن من التركيز على عملك الأساسي</span>
+                </p>
+                <ul class="service-features">
+                    <li>
+                        <span data-lang="en">Cybersecurity</span>
+                        <span data-lang="ar">الأمن السيبراني</span>
+                    </li>
+                    <li>
+                        <span data-lang="en">Network Management</span>
+                        <span data-lang="ar">إدارة الشبكات</span>
+                    </li>
+                    <li>
+                        <span data-lang="en">24/7 Support</span>
+                        <span data-lang="ar">دعم على مدار الساعة</span>
+                    </li>
                 </ul>
             </div>
         </div>
@@ -1125,77 +1536,224 @@
 
     <!-- Why Choose Section -->
     <section class="why-choose" id="features">
-        <h2 class="section-title reveal" style="color: white;">Why Choose Aivolve</h2>
-        <p class="section-subtitle reveal" style="color: white;">Empower your business to boost efficiency, cut costs, and scale with confidence</p>
+        <h2 class="section-title reveal" style="color: white;">
+            <span data-lang="en">Why Choose Aivolve?</span>
+            <span data-lang="ar">لماذا تختار Aivolve؟</span>
+        </h2>
         
         <div class="why-grid">
             <div class="why-card reveal">
-                <div class="why-icon">👁️</div>
-                <h3>Real-time Visibility</h3>
-                <p>Get instant insights into your operations with comprehensive dashboards and real-time monitoring.</p>
-            </div>
-            
-            <div class="why-card reveal">
-                <div class="why-icon">📊</div>
-                <h3>Predictive Analytics</h3>
-                <p>Leverage AI-powered analytics to predict trends, identify opportunities, and prevent issues before they occur.</p>
-            </div>
-            
-            <div class="why-card reveal">
-                <div class="why-icon">⚙️</div>
-                <h3>Seamless Automation</h3>
-                <p>Automate repetitive tasks and complex workflows to increase efficiency and reduce human error.</p>
-            </div>
-            
-            <div class="why-card reveal">
                 <div class="why-icon">🎯</div>
-                <h3>Tailored Solutions</h3>
-                <p>We build around your workflows, not one-size-fits-all templates.</p>
+                <h3>
+                    <span data-lang="en">Tailored Solutions</span>
+                    <span data-lang="ar">حلول مخصصة</span>
+                </h3>
+                <p>
+                    <span data-lang="en">We build around your workflows, not one-size-fits-all templates</span>
+                    <span data-lang="ar">نبني حول سير عملك، وليس قوالب واحدة تناسب الجميع</span>
+                </p>
+            </div>
+            
+            <div class="why-card reveal">
+                <div class="why-icon">⚡</div>
+                <h3>
+                    <span data-lang="en">Agile Delivery</span>
+                    <span data-lang="ar">التسليم السريع</span>
+                </h3>
+                <p>
+                    <span data-lang="en">Fast, flexible development without compromising quality</span>
+                    <span data-lang="ar">تطوير سريع ومرن دون التنازل عن الجودة</span>
+                </p>
+            </div>
+            
+            <div class="why-card reveal">
+                <div class="why-icon">💰</div>
+                <h3>
+                    <span data-lang="en">High ROI</span>
+                    <span data-lang="ar">عائد استثمار مرتفع</span>
+                </h3>
+                <p>
+                    <span data-lang="en">Intelligent automation that boosts efficiency and cuts cost</span>
+                    <span data-lang="ar">أتمتة ذكية تعزز الكفاءة وتقلل التكاليف</span>
+                </p>
+            </div>
+            
+            <div class="why-card reveal">
+                <div class="why-icon">📈</div>
+                <h3>
+                    <span data-lang="en">Scalable by Design</span>
+                    <span data-lang="ar">قابل للتطوير بالتصميم</span>
+                </h3>
+                <p>
+                    <span data-lang="en">Engineered to grow with your business</span>
+                    <span data-lang="ar">مصمم للنمو مع عملك</span>
+                </p>
+            </div>
+            
+            <div class="why-card reveal">
+                <div class="why-icon">🤝</div>
+                <h3>
+                    <span data-lang="en">Expert-Led Partnerships</span>
+                    <span data-lang="ar">شراكات بقيادة الخبراء</span>
+                </h3>
+                <p>
+                    <span data-lang="en">Work with seasoned consultants skilled in application development and cloud architecture</span>
+                    <span data-lang="ar">العمل مع استشاريين ذوي خبرة في تطوير التطبيقات والبنية السحابية</span>
+                </p>
             </div>
         </div>
     </section>
 
-    <!-- About Section -->
-    <section class="about" id="about">
-        <div class="about-content reveal">
-            <h2>About Aivolve Innovations</h2>
-            <p>Aivolve Innovations delivers intelligent, AI-powered IT systems tailored to streamline and optimize operations. Our end-to-end platforms bring real-time visibility, predictive analytics, and automation into one seamless experience.</p>
-            <p>We empower businesses to boost efficiency, cut costs, and scale with confidence through innovative technology solutions that adapt to your unique challenges and growth objectives.</p>
+    <!-- IT Talent Partner Section -->
+    <section class="talent" id="talent">
+        <div class="talent-content reveal">
+            <h2>
+                <span data-lang="en">Your IT Talent Partner</span>
+                <span data-lang="ar">شريكك في مواهب تقنية المعلومات</span>
+            </h2>
+            <p class="talent-description">
+                <span data-lang="en">Through our Offshore-based subsidiary, we specialize in recruiting world-class IT professionals across a wide range of domains. We operate with a highly sophisticated recruitment framework, capable of allocating top IT talent across all domains typically within 10–15 business days.</span>
+                <span data-lang="ar">من خلال شركتنا الفرعية الخارجية، نتخصص في توظيف محترفي تقنية المعلومات على مستوى عالمي عبر مجموعة واسعة من المجالات. نعمل بإطار توظيف متطور للغاية، قادر على تخصيص أفضل مواهب تقنية المعلومات عبر جميع المجالات عادة خلال 10-15 يوم عمل.</span>
+            </p>
+            
+            <div class="talent-features">
+                <div class="talent-feature reveal">
+                    <h3>
+                        <span class="number">01</span>
+                        <span data-lang="en">Cost-Effective Staffing</span>
+                        <span data-lang="ar">توظيف فعال من حيث التكلفة</span>
+                    </h3>
+                    <p>
+                        <span data-lang="en">Access top talent without breaking your budget</span>
+                        <span data-lang="ar">الوصول إلى أفضل المواهب دون تجاوز ميزانيتك</span>
+                    </p>
+                </div>
+                
+                <div class="talent-feature reveal">
+                    <h3>
+                        <span class="number">02</span>
+                        <span data-lang="en">Flexible Service Solutions</span>
+                        <span data-lang="ar">حلول خدمة مرنة</span>
+                    </h3>
+                    <p>
+                        <span data-lang="en">From team augmentation to full project outsourcing</span>
+                        <span data-lang="ar">من تعزيز الفريق إلى الاستعانة بمصادر خارجية للمشروع بالكامل</span>
+                    </p>
+                </div>
+                
+                <div class="talent-feature reveal">
+                    <h3>
+                        <span class="number">03</span>
+                        <span data-lang="en">Deep Technical Expertise</span>
+                        <span data-lang="ar">خبرة تقنية عميقة</span>
+                    </h3>
+                    <p>
+                        <span data-lang="en">Specialists across all IT domains and technologies</span>
+                        <span data-lang="ar">متخصصون في جميع مجالات وتقنيات تقنية المعلومات</span>
+                    </p>
+                </div>
+                
+                <div class="talent-feature reveal">
+                    <h3>
+                        <span class="number">04</span>
+                        <span data-lang="en">Dynamic Recruitment</span>
+                        <span data-lang="ar">التوظيف الديناميكي</span>
+                    </h3>
+                    <p>
+                        <span data-lang="en">Quick deployment within 10-15 business days</span>
+                        <span data-lang="ar">نشر سريع خلال 10-15 يوم عمل</span>
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Clients Section -->
+    <section class="clients" id="clients">
+        <h2 class="reveal">
+            <span data-lang="en">Our Clients</span>
+            <span data-lang="ar">عملاؤنا</span>
+        </h2>
+        
+        <div class="clients-wrapper">
+            <div class="clients-slider">
+                <!-- First set of logos -->
+                <div class="client-logo">
+                    <img src="https://i.ibb.co/7xFk810W/client1.png" alt="Takamul">
+                </div>
+                <div class="client-logo">
+                    <img src="https://i.ibb.co/BV5qYM6M/client2.png" alt="FAB">
+                </div>
+                <div class="client-logo">
+                    <img src="https://i.ibb.co/5XvZTkkP/client3.png" alt="Adwar">
+                </div>
+                <div class="client-logo">
+                    <img src="https://i.ibb.co/dsZK3730/client4.png" alt="Saudi Central Bank">
+                </div>
+                <div class="client-logo">
+                    <img src="https://i.ibb.co/rR183cMZ/client5.png" alt="Taqeem">
+                </div>
+                <div class="client-logo">
+                    <img src="https://i.ibb.co/PShVTxB/client6.png" alt="Salik">
+                </div>
+            </div>
         </div>
     </section>
 
     <!-- Contact Section -->
     <section class="contact" id="contact">
         <div class="contact-content">
-            <h2 class="section-title reveal" style="color: white;">Get In Touch</h2>
-            <p class="section-subtitle reveal" style="color: white;">Ready to transform your business with AI-powered solutions?</p>
+            <h2 class="section-title reveal" style="color: white;">
+                <span data-lang="en">Let's Create Tomorrow</span>
+                <span data-lang="ar">لنصنع الغد معاً</span>
+            </h2>
+            <p class="section-subtitle reveal" style="color: white;">
+                <span data-lang="en">AI innovations. Elite talents. Your future, redefined.</span>
+                <span data-lang="ar">ابتكارات الذكاء الاصطناعي. مواهب متميزة. مستقبلك، معاد تعريفه.</span>
+            </p>
             
             <div class="contact-grid">
                 <div class="contact-info-section reveal">
-                    <h3>Contact Information</h3>
+                    <h3>
+                        <span data-lang="en">Contact Information</span>
+                        <span data-lang="ar">معلومات الاتصال</span>
+                    </h3>
                     <div class="contact-item">
                         <span>📧</span>
                         <span>info@aivolve.sa</span>
                     </div>
                     <div class="contact-item">
                         <span>📱</span>
-                        <span>+966554021112</span>
+                        <span dir="ltr">+966554021112</span>
                     </div>
                     <div class="contact-item">
                         <span>📍</span>
-                        <span>Riyadh, KSA</span>
+                        <span>
+                            <span data-lang="en">Riyadh, Kingdom of Saudi Arabia</span>
+                            <span data-lang="ar">الرياض، المملكة العربية السعودية</span>
+                        </span>
                     </div>
                 </div>
                 
                 <form class="contact-form reveal">
-                    <h3>Send us a message</h3>
+                    <h3>
+                        <span data-lang="en">Send us a message</span>
+                        <span data-lang="ar">أرسل لنا رسالة</span>
+                    </h3>
                     <div class="form-group">
-                        <input type="text" placeholder="Your Name" required>
-                        <input type="email" placeholder="Your Email" required>
+                        <input type="text" data-lang="en" placeholder="Your Name" required>
+                        <input type="text" data-lang="ar" placeholder="اسمك" required>
+                        <input type="email" data-lang="en" placeholder="Your Email" required>
+                        <input type="email" data-lang="ar" placeholder="بريدك الإلكتروني" required>
                     </div>
-                    <input type="text" placeholder="Subject" style="width: 100%; margin-bottom: 15px;" required>
-                    <textarea placeholder="Your Message" required></textarea>
-                    <button type="submit" class="btn btn-primary">Send Message</button>
+                    <input type="text" data-lang="en" placeholder="Subject" style="width: 100%; margin-bottom: 15px;" required>
+                    <input type="text" data-lang="ar" placeholder="الموضوع" style="width: 100%; margin-bottom: 15px;" required>
+                    <textarea data-lang="en" placeholder="Your Message" required></textarea>
+                    <textarea data-lang="ar" placeholder="رسالتك" required></textarea>
+                    <button type="submit" class="btn btn-primary">
+                        <span data-lang="en">Send Message</span>
+                        <span data-lang="ar">إرسال الرسالة</span>
+                    </button>
                 </form>
             </div>
         </div>
@@ -1205,15 +1763,33 @@
     <footer>
         <div class="footer-content">
             <h3 style="color: #AEB938;">AIVOLVE Innovations</h3>
-            <p>Transforming businesses with AI-powered solutions</p>
+            <p>
+                <span data-lang="en">Leveraging AI for Business Solutions</span>
+                <span data-lang="ar">الاستفادة من الذكاء الاصطناعي لحلول الأعمال</span>
+            </p>
             
             <div class="social-links">
-                <a href="#">📧</a>
-                <a href="#">💼</a>
-                <a href="#">🐦</a>
+                <a href="mailto:info@aivolve.sa" title="Email">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                        <path d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/>
+                    </svg>
+                </a>
+                <a href="https://linkedin.com" title="LinkedIn">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                        <path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/>
+                    </svg>
+                </a>
+                <a href="https://twitter.com" title="Twitter/X">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                        <path d="M23.953 4.57a10 10 0 01-2.825.775 4.958 4.958 0 002.163-2.723c-.951.555-2.005.959-3.127 1.184a4.92 4.92 0 00-8.384 4.482C7.69 8.095 4.067 6.13 1.64 3.162a4.822 4.822 0 00-.666 2.475c0 1.71.87 3.213 2.188 4.096a4.904 4.904 0 01-2.228-.616v.06a4.923 4.923 0 003.946 4.827 4.996 4.996 0 01-2.212.085 4.936 4.936 0 004.604 3.417 9.867 9.867 0 01-6.102 2.105c-.39 0-.779-.023-1.17-.067a13.995 13.995 0 007.557 2.209c9.053 0 13.998-7.496 13.998-13.985 0-.21 0-.42-.015-.63A9.935 9.935 0 0024 4.59z"/>
+                    </svg>
+                </a>
             </div>
             
-            <p style="margin-top: 20px; opacity: 0.8;">© 2024 Aivolve Innovations. All rights reserved.</p>
+            <p style="margin-top: 20px; opacity: 0.8;">
+                <span data-lang="en">© 2024 Aivolve Innovations. All rights reserved.</span>
+                <span data-lang="ar">© 2024 Aivolve للابتكارات. جميع الحقوق محفوظة.</span>
+            </p>
         </div>
     </footer>
 
@@ -1372,7 +1948,9 @@
         window.addEventListener('scroll', () => {
             const scrolled = window.pageYOffset;
             const parallax = document.querySelector('.hero');
-            parallax.style.transform = `translateY(${scrolled * 0.5}px)`;
+            if (parallax) {
+                parallax.style.transform = `translateY(${scrolled * 0.5}px)`;
+            }
         });
 
         // Add intersection observer for animations
@@ -1394,16 +1972,37 @@
             observer.observe(el);
         });
 
-        // About section title underline animation
-        const aboutTitle = document.querySelector('.about-content h2');
-        const aboutObserver = new IntersectionObserver((entries) => {
-            entries.forEach(entry => {
-                if (entry.isIntersecting) {
-                    entry.target.classList.add('visible');
-                }
+        // Vision section title underline animation
+        const visionTitle = document.querySelector('.vision-content h2');
+        if (visionTitle) {
+            const visionObserver = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('visible');
+                    }
+                });
             });
-        });
-        aboutObserver.observe(aboutTitle);
+            visionObserver.observe(visionTitle);
+        }
     </script>
 </body>
 </html>
+                </div>
+                <div class="client-logo">
+                    <img src="https://i.ibb.co/5XvZTkkP/client3.png" alt="Adwar">
+                </div>
+                <div class="client-logo">
+                    <img src="https://i.ibb.co/dsZK3730/client4.png" alt="Saudi Central Bank">
+                </div>
+                <div class="client-logo">
+                    <img src="https://i.ibb.co/rR183cMZ/client5.png" alt="Taqeem">
+                </div>
+                <div class="client-logo">
+                    <img src="https://i.ibb.co/PShVTxB/client6.png" alt="Salik">
+                </div>
+                <!-- Duplicate set for continuous scrolling -->
+                <div class="client-logo">
+                    <img src="https://i.ibb.co/7xFk810W/client1.png" alt="Takamul">
+                </div>
+                <div class="client-logo">
+                    <img src="https://i.ibb.co/BV5qYM6M/client2.png" alt="FAB">
