@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>AIVOLVE Innovations - Intelligent AI-Powered IT Systems</title>
+    <title>AIVOLVE - Leveraging AI for Business Solutions</title>
     
     <!-- Google Fonts -->
     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Cairo:wght@300;400;600;700;900&display=swap" rel="stylesheet">
@@ -191,36 +191,21 @@
             width: 100%;
         }
 
-        .cta-nav {
-            background: var(--primary-green);
-            color: var(--dark-bg) !important;
-            padding: 10px 25px;
-            border-radius: 25px;
-            font-weight: 600;
-        }
-
-        .cta-nav:hover {
-            background: var(--text-light);
-            transform: translateY(-2px);
-            box-shadow: 0 5px 15px rgba(174, 185, 56, 0.3);
-        }
-
         .lang-switch {
-            background: transparent;
-            color: var(--text-light);
-            border: 2px solid var(--primary-green);
+            background: var(--primary-green);
+            color: var(--dark-bg);
+            border: none;
             padding: 8px 20px;
             border-radius: 25px;
             cursor: pointer;
             font-weight: 600;
             transition: all 0.3s ease;
-            margin-left: 10px;
         }
 
         .lang-switch:hover {
-            background: var(--primary-green);
-            color: var(--dark-bg);
+            background: var(--text-light);
             transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(174, 185, 56, 0.3);
         }
 
         /* Mobile Menu */
@@ -238,7 +223,7 @@
             transition: 0.3s;
         }
 
-        /* Hero Section - KEEPING THE AMAZING BACKGROUND */
+        /* Hero Section */
         .hero {
             min-height: 100vh;
             display: flex;
@@ -254,8 +239,6 @@
             text-align: center;
             z-index: 2;
             animation: fadeInUp 1s ease;
-            max-width: 900px;
-            padding: 0 20px;
         }
 
         @keyframes fadeInUp {
@@ -287,7 +270,6 @@
             font-size: 1.2rem;
             margin-bottom: 30px;
             opacity: 0.9;
-            line-height: 1.6;
         }
 
         .cta-buttons {
@@ -331,7 +313,7 @@
             transform: translateY(-3px);
         }
 
-        /* Animated Background Shapes - KEEPING THESE AMAZING */
+        /* Animated Background Shapes */
         .floating-shapes {
             position: absolute;
             width: 100%;
@@ -365,16 +347,6 @@
             animation: float-shape 20s infinite ease-in-out reverse;
         }
 
-        .shape3 {
-            width: 80px;
-            height: 80px;
-            background: var(--primary-green);
-            clip-path: polygon(50% 0%, 0% 100%, 100% 100%);
-            top: 40%;
-            left: 50%;
-            animation: float-shape 18s infinite ease-in-out;
-        }
-
         @keyframes float-shape {
             0%, 100% { transform: translate(0, 0) rotate(0deg); }
             33% { transform: translate(30px, -30px) rotate(120deg); }
@@ -400,14 +372,11 @@
             font-size: 1.1rem;
             margin-bottom: 50px;
             opacity: 0.8;
-            max-width: 700px;
-            margin-left: auto;
-            margin-right: auto;
         }
 
         .services-grid {
             display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
             gap: 30px;
             margin-top: 50px;
         }
@@ -416,6 +385,7 @@
             background: white;
             padding: 40px 30px;
             border-radius: 15px;
+            text-align: center;
             transition: all 0.3s ease;
             cursor: pointer;
             position: relative;
@@ -472,105 +442,61 @@
             color: white;
         }
 
-        .service-card p {
-            margin-bottom: 20px;
-            line-height: 1.6;
-        }
-
-        .service-features {
-            list-style: none;
-            padding: 0;
-        }
-
-        .service-features li {
-            padding: 8px 0;
-            position: relative;
-            padding-left: 25px;
-        }
-
-        .service-features li:before {
-            content: '✓';
-            position: absolute;
-            left: 0;
-            color: var(--primary-green);
-            font-weight: bold;
-        }
-
-        .service-card:hover .service-features li:before {
-            color: white;
-        }
-
-        /* Why Choose Section */
-        .why-choose {
+        /* About Section */
+        .about {
             padding: 100px 5%;
             background: var(--dark-bg);
             position: relative;
         }
 
-        .why-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-            gap: 40px;
-            margin-top: 50px;
-        }
-
-        .why-card {
-            text-align: center;
-            padding: 30px;
-            border-radius: 15px;
-            background: rgba(255, 255, 255, 0.05);
-            backdrop-filter: blur(10px);
-            transition: all 0.3s ease;
-        }
-
-        .why-card:hover {
-            transform: translateY(-10px);
-            background: rgba(174, 185, 56, 0.1);
-        }
-
-        .why-icon {
-            width: 100px;
-            height: 100px;
-            margin: 0 auto 20px;
-            background: var(--gradient-1);
-            border-radius: 50%;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            font-size: 2.5rem;
-        }
-
-        .why-card h3 {
-            font-size: 1.5rem;
-            margin-bottom: 15px;
-            color: var(--primary-green);
-        }
-
-        /* About Section */
-        .about {
-            padding: 100px 5%;
-            background: var(--light-bg);
-            color: var(--text-dark);
-        }
-
         .about-content {
-            max-width: 900px;
-            margin: 0 auto;
-            text-align: center;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 50px;
+            align-items: center;
         }
 
-        .about-content h2 {
+        .about-text h2 {
             font-size: 2.5rem;
-            margin-bottom: 30px;
+            margin-bottom: 20px;
             background: var(--gradient-1);
             -webkit-background-clip: text;
             -webkit-text-fill-color: transparent;
         }
 
-        .about-content p {
+        .about-text p {
             line-height: 1.8;
             margin-bottom: 20px;
-            font-size: 1.1rem;
+            opacity: 0.9;
+        }
+
+        .about-image {
+            position: relative;
+            animation: float 3s ease-in-out infinite;
+        }
+
+        .stats {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+            gap: 30px;
+            margin-top: 50px;
+        }
+
+        .stat {
+            text-align: center;
+        }
+
+        .stat-number {
+            font-size: 2.5rem;
+            font-weight: 700;
+            color: var(--primary-green);
+            display: block;
+        }
+
+        .stat-label {
+            font-size: 0.9rem;
+            opacity: 0.8;
+            margin-top: 5px;
         }
 
         /* Contact Section */
@@ -580,60 +506,21 @@
         }
 
         .contact-content {
-            max-width: 1200px;
+            max-width: 800px;
             margin: 0 auto;
-        }
-
-        .contact-grid {
-            display: grid;
-            grid-template-columns: 1fr 1fr;
-            gap: 50px;
-            margin-top: 50px;
-        }
-
-        .contact-info-section h3 {
-            font-size: 1.8rem;
-            margin-bottom: 30px;
-            color: var(--primary-green);
-        }
-
-        .contact-item {
-            display: flex;
-            align-items: center;
-            gap: 15px;
-            margin-bottom: 25px;
-            font-size: 1.1rem;
-        }
-
-        .contact-item span:first-child {
-            font-size: 1.5rem;
-            width: 40px;
-            height: 40px;
-            background: rgba(174, 185, 56, 0.2);
-            border-radius: 50%;
-            display: flex;
-            align-items: center;
-            justify-content: center;
+            text-align: center;
         }
 
         .contact-form {
-            background: rgba(255, 255, 255, 0.05);
-            padding: 40px;
-            border-radius: 20px;
-            backdrop-filter: blur(10px);
-        }
-
-        .contact-form h3 {
-            font-size: 1.8rem;
-            margin-bottom: 30px;
-            color: var(--primary-green);
+            display: grid;
+            gap: 20px;
+            margin-top: 40px;
         }
 
         .form-group {
             display: grid;
             grid-template-columns: 1fr 1fr;
             gap: 20px;
-            margin-bottom: 20px;
         }
 
         .contact-form input,
@@ -666,36 +553,39 @@
             grid-column: 1 / -1;
         }
 
+        .contact-info {
+            display: flex;
+            justify-content: center;
+            gap: 40px;
+            margin-top: 40px;
+            flex-wrap: wrap;
+        }
+
+        .contact-item {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
         /* Footer */
         footer {
             background: var(--dark-bg);
-            padding: 50px 5%;
+            padding: 40px 5%;
+            text-align: center;
             border-top: 1px solid rgba(174, 185, 56, 0.2);
         }
 
         .footer-content {
-            max-width: 1200px;
-            margin: 0 auto;
-            display: grid;
-            grid-template-columns: 2fr 1fr;
-            gap: 50px;
-        }
-
-        .footer-brand h3 {
-            font-size: 1.8rem;
-            margin-bottom: 15px;
-            color: var(--primary-green);
-        }
-
-        .footer-brand p {
-            opacity: 0.8;
-            line-height: 1.6;
-            margin-bottom: 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 30px;
         }
 
         .social-links {
             display: flex;
-            gap: 15px;
+            gap: 20px;
         }
 
         .social-links a {
@@ -714,14 +604,6 @@
             background: var(--primary-green);
             color: var(--dark-bg);
             transform: translateY(-3px);
-        }
-
-        .footer-bottom {
-            text-align: center;
-            margin-top: 40px;
-            padding-top: 30px;
-            border-top: 1px solid rgba(255, 255, 255, 0.1);
-            opacity: 0.6;
         }
 
         /* Animations on Scroll */
@@ -748,7 +630,6 @@
                 flex-direction: column;
                 justify-content: center;
                 transition: right 0.3s ease;
-                padding: 20px;
             }
 
             .nav-links.active {
@@ -759,11 +640,7 @@
                 display: flex;
             }
 
-            .services-grid {
-                grid-template-columns: 1fr;
-            }
-
-            .contact-grid {
+            .about-content {
                 grid-template-columns: 1fr;
             }
 
@@ -771,21 +648,12 @@
                 grid-template-columns: 1fr;
             }
 
-            .footer-content {
-                grid-template-columns: 1fr;
-                text-align: center;
-            }
-
-            .social-links {
-                justify-content: center;
-            }
-
             .hero h1 {
                 font-size: 2rem;
             }
 
-            .why-grid {
-                grid-template-columns: 1fr;
+            .stats {
+                grid-template-columns: repeat(2, 1fr);
             }
         }
 
@@ -807,20 +675,6 @@
 
         .rtl .service-card:hover::before {
             right: 0;
-        }
-
-        .rtl .service-features li {
-            padding-left: 0;
-            padding-right: 25px;
-        }
-
-        .rtl .service-features li:before {
-            left: auto;
-            right: 0;
-        }
-
-        .rtl .contact-item {
-            flex-direction: row-reverse;
         }
 
         /* Hide elements for language switching */
@@ -858,20 +712,18 @@
                 <div class="logo-icon">
                     <div class="triangle"></div>
                 </div>
-                <span>AIVOLVE Innovations</span>
+                <span>AIVOLVE</span>
             </a>
             
             <ul class="nav-links">
+                <li><a href="#home" data-lang="en" class="active">Home</a></li>
+                <li><a href="#home" data-lang="ar">الرئيسية</a></li>
                 <li><a href="#services" data-lang="en" class="active">Services</a></li>
                 <li><a href="#services" data-lang="ar">الخدمات</a></li>
-                <li><a href="#features" data-lang="en" class="active">Features</a></li>
-                <li><a href="#features" data-lang="ar">المميزات</a></li>
                 <li><a href="#about" data-lang="en" class="active">About</a></li>
                 <li><a href="#about" data-lang="ar">من نحن</a></li>
                 <li><a href="#contact" data-lang="en" class="active">Contact</a></li>
                 <li><a href="#contact" data-lang="ar">اتصل بنا</a></li>
-                <li><a href="#contact" class="cta-nav" data-lang="en" style="display: inline-block;">Get Started</a></li>
-                <li><a href="#contact" class="cta-nav" data-lang="ar">ابدأ الآن</a></li>
                 <li><button class="lang-switch" onclick="toggleLanguage()">AR</button></li>
             </ul>
             
@@ -883,23 +735,24 @@
         </div>
     </nav>
 
-    <!-- Hero Section with AMAZING BACKGROUND -->
+    <!-- Hero Section -->
     <section class="hero" id="home">
         <div class="floating-shapes">
             <div class="shape shape1"></div>
             <div class="shape shape2"></div>
-            <div class="shape shape3"></div>
         </div>
         <div class="hero-content">
-            <h1 data-lang="en" class="active">Intelligent AI-Powered IT Systems</h1>
-            <h1 data-lang="ar">أنظمة تكنولوجيا معلومات ذكية مدعومة بالذكاء الاصطناعي</h1>
+            <h1 data-lang="en" class="active">Leveraging AI for Business Solutions</h1>
+            <h1 data-lang="ar">تسخير الذكاء الاصطناعي لحلول الأعمال</h1>
             
-            <p data-lang="en" class="active">Streamline and optimize your operations with our end-to-end platforms that bring real-time visibility, predictive analytics, and automation into one seamless experience.</p>
-            <p data-lang="ar">قم بتبسيط وتحسين عملياتك من خلال منصاتنا الشاملة التي توفر رؤية فورية وتحليلات تنبؤية وأتمتة في تجربة واحدة سلسة.</p>
+            <p data-lang="en" class="active">Where Your Vision Meets AI Innovation</p>
+            <p data-lang="ar">حيث تلتقي رؤيتك مع ابتكار الذكاء الاصطناعي</p>
             
             <div class="cta-buttons">
-                <a href="#contact" class="btn btn-primary" data-lang="en" style="display: inline-block;">Start Your Transformation</a>
-                <a href="#contact" class="btn btn-primary" data-lang="ar">ابدأ تحولك الرقمي</a>
+                <a href="#services" class="btn btn-primary" data-lang="en" style="display: inline-block;">Get Started</a>
+                <a href="#services" class="btn btn-primary" data-lang="ar">ابدأ الآن</a>
+                <a href="#about" class="btn btn-secondary" data-lang="en" style="display: inline-block;">Learn More</a>
+                <a href="#about" class="btn btn-secondary" data-lang="ar">اعرف المزيد</a>
             </div>
         </div>
         <div id="particles-js"></div>
@@ -908,26 +761,26 @@
     <!-- Services Section -->
     <section class="services" id="services">
         <div class="fade-in">
-            <h2 class="section-title" data-lang="en" style="display: block;">Our Services</h2>
-            <h2 class="section-title" data-lang="ar">خدماتنا</h2>
-            <p class="section-subtitle" data-lang="en" style="display: block;">Comprehensive AI-driven solutions tailored to your business needs</p>
-            <p class="section-subtitle" data-lang="ar">حلول شاملة مدعومة بالذكاء الاصطناعي مصممة خصيصاً لاحتياجات عملك</p>
+            <h2 class="section-title" data-lang="en" style="display: block;">What We Deliver</h2>
+            <h2 class="section-title" data-lang="ar">ما نقدمه</h2>
+            <p class="section-subtitle" data-lang="en" style="display: block;">Comprehensive AI-powered solutions tailored to your needs</p>
+            <p class="section-subtitle" data-lang="ar">حلول شاملة مدعومة بالذكاء الاصطناعي مصممة خصيصاً لاحتياجاتك</p>
             
             <div class="services-grid">
                 <div class="service-card fade-in">
-                    <div class="service-icon">🛡️</div>
-                    <h3 data-lang="en" style="display: block;">Managed IT Services</h3>
-                    <h3 data-lang="ar">خدمات تكنولوجيا المعلومات المُدارة</h3>
-                    <p data-lang="en" style="display: block;">End-to-end management of IT operations, infrastructure, and services so you can focus on your core business.</p>
-                    <p data-lang="ar">إدارة شاملة لعمليات وبنية وخدمات تكنولوجيا المعلومات حتى تتمكن من التركيز على عملك الأساسي.</p>
-                    <ul class="service-features">
-                        <li data-lang="en" style="display: block;">Cybersecurity</li>
-                        <li data-lang="ar">الأمن السيبراني</li>
-                        <li data-lang="en" style="display: block;">Network Management</li>
-                        <li data-lang="ar">إدارة الشبكات</li>
-                        <li data-lang="en" style="display: block;">Remote Monitoring and Support</li>
-                        <li data-lang="ar">المراقبة والدعم عن بُعد</li>
-                    </ul>
+                    <div class="service-icon">🤖</div>
+                    <h3 data-lang="en" style="display: block;">AI & Advanced Analytics</h3>
+                    <h3 data-lang="ar">الذكاء الاصطناعي والتحليلات المتقدمة</h3>
+                    <p data-lang="en" style="display: block;">Predictive insights and smart automation that turn data into decisions</p>
+                    <p data-lang="ar">رؤى تنبؤية وأتمتة ذكية تحول البيانات إلى قرارات</p>
+                </div>
+                
+                <div class="service-card fade-in">
+                    <div class="service-icon">☁️</div>
+                    <h3 data-lang="en" style="display: block;">Cloud Infrastructure</h3>
+                    <h3 data-lang="ar">البنية التحتية السحابية</h3>
+                    <p data-lang="en" style="display: block;">Secure, scalable, and future-ready architectures that grow with you</p>
+                    <p data-lang="ar">بنى تحتية آمنة وقابلة للتوسع وجاهزة للمستقبل تنمو معك</p>
                 </div>
                 
                 <div class="service-card fade-in">
@@ -936,28 +789,407 @@
                     <h3 data-lang="ar">تطوير البرمجيات المخصصة</h3>
                     <p data-lang="en" style="display: block;">Scalable, integrated solutions tailored to your unique business needs</p>
                     <p data-lang="ar">حلول قابلة للتوسع ومتكاملة مصممة خصيصاً لاحتياجات عملك الفريدة</p>
-                    <ul class="service-features">
-                        <li data-lang="en" style="display: block;">AI & Advanced Analytics</li>
-                        <li data-lang="ar">الذكاء الاصطناعي والتحليلات المتقدمة</li>
-                        <li data-lang="en" style="display: block;">System Integration</li>
-                        <li data-lang="ar">تكامل الأنظمة</li>
-                        <li data-lang="en" style="display: block;">Data Analytics</li>
-                        <li data-lang="ar">تحليل البيانات</li>
-                    </ul>
                 </div>
                 
                 <div class="service-card fade-in">
-                    <div class="service-icon">☁️</div>
-                    <h3 data-lang="en" style="display: block;">Cloud Infrastructure</h3>
-                    <h3 data-lang="ar">البنية التحتية السحابية</h3>
-                    <p data-lang="en" style="display: block;">Secure, scalable, and future-ready architectures that grow with you.</p>
-                    <p data-lang="ar">بنى تحتية آمنة وقابلة للتوسع وجاهزة للمستقبل تنمو معك.</p>
-                    <ul class="service-features">
-                        <li data-lang="en" style="display: block;">Cloud Migration</li>
-                        <li data-lang="ar">الترحيل السحابي</li>
-                        <li data-lang="en" style="display: block;">Hybrid Cloud Solutions</li>
-                        <li data-lang="ar">حلول السحابة الهجينة</li>
-                        <li data-lang="en" style="display: block;">Cloud Security</li>
-                        <li data-lang="ar">أمن السحابة</li>
-                    </ul>
+                    <div class="service-icon">🔧</div>
+                    <h3 data-lang="en" style="display: block;">Managed IT Services</h3>
+                    <h3 data-lang="ar">خدمات تكنولوجيا المعلومات المُدارة</h3>
+                    <p data-lang="en" style="display: block;">End-to-end management of IT operations, infrastructure, and services</p>
+                    <p data-lang="ar">إدارة شاملة لعمليات وبنية وخدمات تكنولوجيا المعلومات</p>
                 </div>
+                
+                <div class="service-card fade-in">
+                    <div class="service-icon">🔗</div>
+                    <h3 data-lang="en" style="display: block;">System Integration</h3>
+                    <h3 data-lang="ar">تكامل الأنظمة</h3>
+                    <p data-lang="en" style="display: block;">Eliminate silos by connecting applications, data, and teams across platforms</p>
+                    <p data-lang="ar">القضاء على العزلة من خلال ربط التطبيقات والبيانات والفرق عبر المنصات</p>
+                </div>
+                
+                <div class="service-card fade-in">
+                    <div class="service-icon">📊</div>
+                    <h3 data-lang="en" style="display: block;">Data Analytics</h3>
+                    <h3 data-lang="ar">تحليل البيانات</h3>
+                    <p data-lang="en" style="display: block;">From raw data to actionable intelligence—drive smarter strategies</p>
+                    <p data-lang="ar">من البيانات الخام إلى الذكاء القابل للتنفيذ - قيادة استراتيجيات أكثر ذكاءً</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <div class="about-content fade-in">
+            <div class="about-text">
+                <h2 data-lang="en" style="display: block;">Our Story & Strategic Reach</h2>
+                <h2 data-lang="ar">قصتنا والوصول الاستراتيجي</h2>
+                
+                <p data-lang="en" style="display: block;">As a company born in Saudi Arabia, Aivolve was founded by a team of visionary partners with deep expertise in high-impact projects across public and private sectors. This foundation helped us quickly form strong alliances with international technology vendors, enterprise clients, and regional partners, accelerating our growth.</p>
+                <p data-lang="ar">كشركة ولدت في المملكة العربية السعودية، تأسست Aivolve من قبل فريق من الشركاء أصحاب الرؤية مع خبرة عميقة في المشاريع عالية التأثير عبر القطاعين العام والخاص.</p>
+                
+                <p data-lang="en" style="display: block;">We proudly operate a specialized subsidiary offshore focused on sourcing top-tier IT talent across all domains. Through this regional hub, we offer scalable, high-quality IT services and dedicated teams to meet evolving business needs across the globe.</p>
+                <p data-lang="ar">نحن نشغل بفخر شركة تابعة متخصصة في الخارج تركز على الحصول على أفضل مواهب تكنولوجيا المعلومات عبر جميع المجالات.</p>
+            </div>
+            
+            <div class="about-image">
+                <svg width="400" height="400" viewBox="0 0 400 400">
+                    <defs>
+                        <linearGradient id="gradient" x1="0%" y1="0%" x2="100%" y2="100%">
+                            <stop offset="0%" style="stop-color:#0A5B5D;stop-opacity:1" />
+                            <stop offset="100%" style="stop-color:#AEB938;stop-opacity:1" />
+                        </linearGradient>
+                    </defs>
+                    <g transform="translate(200,200)">
+                        <polygon points="0,-100 -87,50 87,50" fill="none" stroke="url(#gradient)" stroke-width="4" opacity="0.3" transform="scale(1.8)">
+                            <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="20s" repeatCount="indefinite"/>
+                        </polygon>
+                        <polygon points="0,-80 -69,40 69,40" fill="none" stroke="url(#gradient)" stroke-width="3" opacity="0.5" transform="scale(1.5)">
+                            <animateTransform attributeName="transform" type="rotate" from="360" to="0" dur="15s" repeatCount="indefinite"/>
+                        </polygon>
+                        <polygon points="0,-60 -52,30 52,30" fill="url(#gradient)" opacity="0.8">
+                            <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="10s" repeatCount="indefinite"/>
+                        </polygon>
+                    </g>
+                </svg>
+            </div>
+        </div>
+        
+        <div class="stats fade-in">
+            <div class="stat">
+                <span class="stat-number" data-counter="50">0</span>
+                <span class="stat-label" data-lang="en" style="display: block;">Projects Completed</span>
+                <span class="stat-label" data-lang="ar">مشروع مكتمل</span>
+            </div>
+            <div class="stat">
+                <span class="stat-number" data-counter="100">0</span>
+                <span class="stat-label" data-lang="en" style="display: block;">Happy Clients</span>
+                <span class="stat-label" data-lang="ar">عميل سعيد</span>
+            </div>
+            <div class="stat">
+                <span class="stat-number" data-counter="15">0</span>
+                <span class="stat-label" data-lang="en" style="display: block;">Years Experience</span>
+                <span class="stat-label" data-lang="ar">سنوات الخبرة</span>
+            </div>
+            <div class="stat">
+                <span class="stat-number" data-counter="24">0</span>
+                <span class="stat-label" data-lang="en" style="display: block;">Team Members</span>
+                <span class="stat-label" data-lang="ar">أعضاء الفريق</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <div class="contact-content fade-in">
+            <h2 class="section-title" data-lang="en" style="display: block;">Let's Create Tomorrow</h2>
+            <h2 class="section-title" data-lang="ar">دعونا نصنع الغد</h2>
+            <p class="section-subtitle" data-lang="en" style="display: block;">AI innovations. Elite talents. Your future, redefined.</p>
+            <p class="section-subtitle" data-lang="ar">ابتكارات الذكاء الاصطناعي. مواهب النخبة. مستقبلك، بإعادة تعريف.</p>
+            
+            <form class="contact-form">
+                <div class="form-group">
+                    <input type="text" placeholder="Your Name" data-lang="en" required>
+                    <input type="text" placeholder="اسمك" data-lang="ar" style="display: none;" required>
+                    <input type="email" placeholder="Your Email" data-lang="en" required>
+                    <input type="email" placeholder="بريدك الإلكتروني" data-lang="ar" style="display: none;" required>
+                </div>
+                <textarea placeholder="Your Message" data-lang="en" required></textarea>
+                <textarea placeholder="رسالتك" data-lang="ar" style="display: none;" required></textarea>
+                <button type="submit" class="btn btn-primary" data-lang="en" style="display: block;">Send Message</button>
+                <button type="submit" class="btn btn-primary" data-lang="ar">إرسال رسالة</button>
+            </form>
+            
+            <div class="contact-info">
+                <div class="contact-item">
+                    <span>📧</span>
+                    <span>info@aivolve.sa</span>
+                </div>
+                <div class="contact-item">
+                    <span>📍</span>
+                    <span data-lang="en" style="display: inline;">Riyadh, Saudi Arabia</span>
+                    <span data-lang="ar">الرياض، المملكة العربية السعودية</span>
+                </div>
+                <div class="contact-item">
+                    <span>📱</span>
+                    <span dir="ltr">+966 55 402 1112</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div>
+                <p>&copy; 2024 AIVOLVE. <span data-lang="en" style="display: inline;">All rights reserved.</span><span data-lang="ar">جميع الحقوق محفوظة.</span></p>
+            </div>
+            <div class="social-links">
+                <a href="#" aria-label="LinkedIn">
+                    <svg width="20" height="20" fill="currentColor" viewBox="0 0 24 24">
+                        <path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/>
+                    </svg>
+                </a>
+                <a href="#" aria-label="Twitter">
+                    <svg width="20" height="20" fill="currentColor" viewBox="0 0 24 24">
+                        <path d="M23 3a10.9 10.9 0 01-3.14 1.53 4.48 4.48 0 00-7.86 3v1A10.66 10.66 0 013 4s-4 9 5 13a11.64 11.64 0 01-7 2c9 5 20 0 20-11.5a4.5 4.5 0 00-.08-.83A7.72 7.72 0 0023 3z"/>
+                    </svg>
+                </a>
+                <a href="#" aria-label="GitHub">
+                    <svg width="20" height="20" fill="currentColor" viewBox="0 0 24 24">
+                        <path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/>
+                    </svg>
+                </a>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Loading Screen
+        window.addEventListener('load', () => {
+            setTimeout(() => {
+                document.querySelector('.loader-wrapper').classList.add('fade-out');
+            }, 1000);
+        });
+
+        // Navigation Scroll Effect
+        window.addEventListener('scroll', () => {
+            const navbar = document.getElementById('navbar');
+            if (window.scrollY > 50) {
+                navbar.classList.add('scrolled');
+            } else {
+                navbar.classList.remove('scrolled');
+            }
+        });
+
+        // Mobile Menu Toggle
+        function toggleMenu() {
+            const navLinks = document.querySelector('.nav-links');
+            navLinks.classList.toggle('active');
+        }
+
+        // Language Toggle
+        let currentLang = 'en';
+        
+        function toggleLanguage() {
+            const langButton = document.querySelector('.lang-switch');
+            const body = document.body;
+            
+            if (currentLang === 'en') {
+                currentLang = 'ar';
+                langButton.textContent = 'EN';
+                body.classList.add('rtl');
+                body.setAttribute('dir', 'rtl');
+                document.documentElement.setAttribute('lang', 'ar');
+            } else {
+                currentLang = 'en';
+                langButton.textContent = 'AR';
+                body.classList.remove('rtl');
+                body.setAttribute('dir', 'ltr');
+                document.documentElement.setAttribute('lang', 'en');
+            }
+            
+            // Toggle language elements
+            document.querySelectorAll('[data-lang]').forEach(element => {
+                if (element.getAttribute('data-lang') === currentLang) {
+                    element.style.display = element.tagName === 'SPAN' || element.tagName === 'A' || element.tagName === 'BUTTON' ? 'inline-block' : 'block';
+                } else {
+                    element.style.display = 'none';
+                }
+            });
+        }
+
+        // Smooth Scroll for Navigation Links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                    // Close mobile menu if open
+                    document.querySelector('.nav-links').classList.remove('active');
+                }
+            });
+        });
+
+        // Intersection Observer for Fade-in Animations
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('active');
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.fade-in').forEach(el => {
+            observer.observe(el);
+        });
+
+        // Counter Animation
+        const counterObserver = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    const counter = entry.target;
+                    const target = parseInt(counter.getAttribute('data-counter'));
+                    let current = 0;
+                    const increment = target / 100;
+                    const timer = setInterval(() => {
+                        current += increment;
+                        if (current >= target) {
+                            counter.textContent = target + '+';
+                            clearInterval(timer);
+                        } else {
+                            counter.textContent = Math.floor(current) + '+';
+                        }
+                    }, 20);
+                    counterObserver.unobserve(counter);
+                }
+            });
+        }, { threshold: 0.5 });
+
+        document.querySelectorAll('[data-counter]').forEach(counter => {
+            counterObserver.observe(counter);
+        });
+
+        // Form Submission
+        document.querySelector('.contact-form').addEventListener('submit', (e) => {
+            e.preventDefault();
+            alert(currentLang === 'en' ? 'Thank you for your message! We will get back to you soon.' : 'شكراً لرسالتك! سنتواصل معك قريباً.');
+        });
+
+        // Parallax Effect on Mouse Move
+        document.addEventListener('mousemove', (e) => {
+            const shapes = document.querySelectorAll('.shape');
+            const x = e.clientX / window.innerWidth;
+            const y = e.clientY / window.innerHeight;
+            
+            shapes.forEach((shape, index) => {
+                const speed = (index + 1) * 2;
+                const xOffset = (x - 0.5) * speed * 10;
+                const yOffset = (y - 0.5) * speed * 10;
+                shape.style.transform = `translate(${xOffset}px, ${yOffset}px)`;
+            });
+        });
+
+        // Typing Effect for Hero Title
+        class TypeWriter {
+            constructor(element, words, wait = 3000) {
+                this.element = element;
+                this.words = words;
+                this.text = '';
+                this.wordIndex = 0;
+                this.wait = parseInt(wait, 10);
+                this.isDeleting = false;
+                this.type();
+            }
+
+            type() {
+                const current = this.wordIndex % this.words.length;
+                const fullText = this.words[current];
+
+                if (this.isDeleting) {
+                    this.text = fullText.substring(0, this.text.length - 1);
+                } else {
+                    this.text = fullText.substring(0, this.text.length + 1);
+                }
+
+                this.element.innerHTML = `<span class="typing">${this.text}</span>`;
+
+                let typeSpeed = 100;
+
+                if (this.isDeleting) {
+                    typeSpeed /= 2;
+                }
+
+                if (!this.isDeleting && this.text === fullText) {
+                    typeSpeed = this.wait;
+                    this.isDeleting = true;
+                } else if (this.isDeleting && this.text === '') {
+                    this.isDeleting = false;
+                    this.wordIndex++;
+                    typeSpeed = 500;
+                }
+
+                setTimeout(() => this.type(), typeSpeed);
+            }
+        }
+
+        // Initialize typing effect (optional - comment out if not needed)
+        // document.addEventListener('DOMContentLoaded', () => {
+        //     const element = document.querySelector('.hero h1');
+        //     const words = ['Leveraging AI for Business Solutions', 'Where Your Vision Meets AI Innovation'];
+        //     new TypeWriter(element, words);
+        // });
+
+        // Add smooth reveal for service cards on hover
+        document.querySelectorAll('.service-card').forEach(card => {
+            card.addEventListener('mouseenter', function() {
+                this.style.transform = 'translateY(-10px) scale(1.02)';
+            });
+            
+            card.addEventListener('mouseleave', function() {
+                this.style.transform = 'translateY(0) scale(1)';
+            });
+        });
+
+        // Particles.js Configuration (optional - requires particles.js library)
+        // Simplified particle effect using CSS/JS
+        function createParticles() {
+            const particlesContainer = document.getElementById('particles-js');
+            if (!particlesContainer) return;
+            
+            for (let i = 0; i < 50; i++) {
+                const particle = document.createElement('div');
+                particle.style.position = 'absolute';
+                particle.style.width = '2px';
+                particle.style.height = '2px';
+                particle.style.background = '#AEB938';
+                particle.style.opacity = '0.3';
+                particle.style.left = Math.random() * 100 + '%';
+                particle.style.top = Math.random() * 100 + '%';
+                particle.style.animation = `float-particle ${10 + Math.random() * 20}s linear infinite`;
+                particlesContainer.appendChild(particle);
+            }
+        }
+
+        // CSS for particle animation
+        const style = document.createElement('style');
+        style.textContent = `
+            @keyframes float-particle {
+                0% { transform: translateY(0) translateX(0); }
+                25% { transform: translateY(-50px) translateX(25px); }
+                50% { transform: translateY(0) translateX(50px); }
+                75% { transform: translateY(50px) translateX(25px); }
+                100% { transform: translateY(0) translateX(0); }
+            }
+        `;
+        document.head.appendChild(style);
+
+        createParticles();
+
+        // Performance optimization - Throttle scroll events
+        let ticking = false;
+        function requestTick(callback) {
+            if (!ticking) {
+                window.requestAnimationFrame(callback);
+                ticking = true;
+            }
+        }
+
+        window.addEventListener('scroll', () => {
+            requestTick(() => {
+                // Handle scroll animations here
+                ticking = false;
+            });
+        });
+    </script>
+</body>
+</html>
